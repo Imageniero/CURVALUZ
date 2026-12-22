@@ -1,6 +1,6 @@
 # CURVALUZ
 
-**El matamarcianos donde la luz se curva.** Un regalo de Navidad de [Imageniero](https://www.imageniero.com) 🎄
+**El matamarcianos donde la luz se curva.**
 
 ![CURVALUZ](banner.png)
 
